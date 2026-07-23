@@ -1,0 +1,31 @@
+/* THEME PALETTE - "make a contract" */
+:root {
+    --soul-pink: #ff7eb9;
+    --cream: #fff5f8;
+    --soft-text: #4a3f5c;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--soft-text);
+    font-family: Poppins, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50pt;
+}
+
+.game-wrap {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    background-color: var(--soul-pink);
+    color: white;
+    border: none;
+    padding: 8pt 15pt;
+    border-radius: 4px;
+    cursor: pointer;
+}
