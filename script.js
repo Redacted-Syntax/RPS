@@ -12,7 +12,6 @@ const getComputerChoice = () => {
 
 const playRound = (event) => {
   event.preventDefault();
-
   const userChoice = document.querySelector("#user-choice").value;
   const computerChoice = getComputerChoice();
 
@@ -42,5 +41,4 @@ const playRound = (event) => {
     <p>Computer chose: <strong>${computerChoice}</strong></p>
   `;
 };
-
 rpsForm.addEventListener("submit", playRound);
